@@ -1,0 +1,28 @@
+{
+    "train": [
+        "IXI267-HH-1772",
+        "IXI241-Guys-0833",
+        "IXI644-Guys-1121",
+        "IXI046-Guys-0824",
+        "IXI264-Guys-0854",
+        "IXI495-Guys-1009",
+        "IXI040-Guys-0724",
+        "IXI038-Guys-0729",
+        "IXI118-Guys-0764",
+        "IXI297-Guys-0886",
+        "IXI330-Guys-0881",
+        "IXI270-Guys-0847",
+        "IXI596-IOP-1160",
+        "IXI129-Guys-0775"
+    ],
+    "validation": [
+        "IXI044-Guys-0712",
+        "IXI174-HH-1571"
+    ],
+    "test": [
+        "IXI140-Guys-0787",
+        "IXI112-Guys-0735",
+        "IXI492-Guys-1022",
+        "IXI285-Guys-0857"
+    ]
+}
